@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    /* === Salida y estructura === */
+    "target": "ESNext",                     
+    "module": "NodeNext",                   
+    "moduleResolution": "NodeNext", // set "target": "ESNext" above if you want ES2024-like output
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* === Entorno === */
+    "lib": ["ES2022"],
+    "types": ["node"],                      // tipos del entorno Node.js
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+
+    /* === Paths (para imports absolutos tipo "@/") === */
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["*"]
+    },
+
+    /* === Mapas y compilación === */
+    "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false,
+
+    /* === Seguridad y control === */
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": ["src", "src/types"],
+  "exclude": ["node_modules"]
+}
